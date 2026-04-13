@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: hsl(217, 54%, 11%);
+}
+
+.card {
+  max-width: 15rem;
+  background: hsl(216, 50%, 16%);
+  height: auto;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  padding-bottom: 0.2rem;
+}
+
+.img-wrapper {
+  position: relative;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: hsla(178, 100%, 50%, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.img-wrapper:hover .overlay {
+  opacity: 1;
+}
+
+.equilibrium-img {
+  width: 100%;
+  display: block;
+  border-radius: 0.5rem;
+}
+
+.equilibrium-img:hover {
+  cursor: pointer;
+  background-color: hsl(178, 100%, 50%);
+}
+
+h1 {
+  color: hsl(0, 0%, 100%);
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+h1:hover {
+  cursor: pointer;
+  color: hsl(178, 100%, 50%);
+}
+
+p {
+  color: hsl(215, 51%, 70%);
+  font-size: 0.7rem;
+  margin: 0.5rem 0;
+}
+
+.eth-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.eth-amount {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.amount {
+  color: hsl(178, 100%, 50%);
+  font-size: 0.7rem;
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.time-left {
+  color: hsl(215, 51%, 70%);
+  font-size: 0.7rem;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: hsl(215, 32%, 27%);
+}
+
+.avatar-pfp {
+  width: 1.75rem;
+  margin: 1rem 0;
+}
+
+.creator {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.creator-name {
+  color: hsl(0, 0%, 100%);
+}
+
+.creator-name:hover {
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
